@@ -1,0 +1,82 @@
+{
+  "version": 3,
+  "environment": "production",
+  "wsRelayUrl": "wss://deartell-server.onrender.com/v1/ws",
+  "supabaseRestUrl": "https://your-project.supabase.co/rest/v1",
+  "supabaseAnonKey": "REPLACE_WITH_PUBLIC_ANON_KEY",
+  "cdnBaseUrl": "https://cdn.deartell.com/file/deartell-ephemeral",
+  "b2AuthUrl": "https://deartell-server.onrender.com/v1/media/b2-upload-auth",
+  "b2DeleteWebhookUrl": "https://deartell-server.onrender.com/v1/media/ack-wipe",
+  "stunServers": [
+    "stun:stun.l.google.com:19302",
+    "stun:stun1.l.google.com:19302"
+  ],
+  "mapStyleUrl": "https://tiles.openfreemap.org/styles/liberty",
+  "pmtilesUrl": "https://infogiant.github.io/deartell-maps/kathmandu_valley.pmtiles",
+  "osrmBaseUrl": "https://router.project-osrm.org/route/v1/driving",
+  "postcardTemplatesUrl": "https://deartell.github.io/templates.json",
+  "miniApps": [
+    {
+      "id": "sample-calculator",
+      "title": "Bill Splitter & Tip Calculator",
+      "url": "https://deartell.github.io/miniapps/sample-calculator/index.html"
+    }
+  ],
+  "primary_map_style_url": "https://tiles.openfreemap.org/styles/liberty",
+  "backup_map_style_url": "https://infogiant.github.io/deartell-maps/kathmandu_valley.pmtiles",
+  "map_disk_cache_mb": 50,
+  "enable_typing_indicators": true,
+  "direct_doc_upload_enabled": false,
+  "mini_app_thumbnail_spec": {
+    "icon_px": "512x512",
+    "icon_ratio": "1:1",
+    "max_kb": 80,
+    "formats": [
+      "webp",
+      "avif"
+    ],
+    "banner_px": "1200x675",
+    "banner_ratio": "16:9"
+  },
+  "banners": [
+    {
+      "id": "bn_home",
+      "placement": "home",
+      "title": "Deartell Live",
+      "subtitle": "Fast E2EE chat & local rides",
+      "ctaLabel": "Explore",
+      "ctaRoute": "deartell://discover",
+      "imageUrl": "banners/banner_home.webp",
+      "enabled": true,
+      "showImage": true
+    },
+    {
+      "id": "bn_discover",
+      "placement": "discover",
+      "title": "Local Businesses",
+      "subtitle": "Order directly in chat",
+      "ctaLabel": "Browse",
+      "ctaRoute": "deartell://page/cedarroast?tab=products",
+      "imageUrl": "banners/banner_discover.webp",
+      "enabled": true,
+      "showImage": true
+    },
+    {
+      "id": "bn_apps",
+      "placement": "apps",
+      "title": "Mini-Apps Hub",
+      "subtitle": "Games, Ride & Split Bills",
+      "ctaLabel": "Launch",
+      "ctaRoute": "deartell://apps",
+      "imageUrl": "banners/banner_miniapps.webp",
+      "enabled": true,
+      "showImage": true
+    }
+  ],
+  "kathmandu_valley_bbox": {
+    "minLat": 27.55,
+    "maxLat": 27.85,
+    "minLon": 85.18,
+    "maxLon": 85.56
+  }
+}
